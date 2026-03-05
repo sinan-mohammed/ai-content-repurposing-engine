@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-groq
+sentence-transformers
+beautifulsoup4
+newspaper3k
+lxml_html_clean
+pydantic
